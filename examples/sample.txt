@@ -1,0 +1,6 @@
+Hello! This is a sample text file for encryption testing.
+You can encrypt this file using either:
+1. Caesar Cipher - Simple character shifting
+2. Fernet Encryption - Strong cryptographic encryption
+
+Try both methods to see the difference!
